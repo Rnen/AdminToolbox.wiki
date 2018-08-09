@@ -12,7 +12,7 @@ admintoolbox_tutorial_dmg_allowed | List | -1 | What damage types the TUTORIAL r
 admintoolbox_Round_damageMultiplier | Float | 1 | Multiplies all damage by this number
 +admintoolbox_endedRound_damageMultiplier | Float | 1 | Multiplies all damage by this number after round ends. For maximum chaos enter high number (10 or something) To turn off dmg on round end, enter `0`.
 admintoolbox_decontamination_damagemultiplier | Float | 1 | Multiplies LCZ decontaimnent damage with the specified number
-admintoolbox_block_role_damage | attackerRole:victimRole1:victimRole2:ect |  |  Blocks damage between specified roles.
+admintoolbox_block_role_damage | attackerRole : victimRole1 : victimRole2 : ect, attackerRole2 : victimRole4 |  |  Blocks damage between specified roles.
 
 admintoolbox_info_player_join | Boolean | False | Writes Playername in server console when player joins (Currently only works for players joining, not leaving)
 
