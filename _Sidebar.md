@@ -1,1 +1,1 @@
-[General]()
+[General](https://github.com/Rnen/AdminToolbox/wiki/Configuration-Documentation#general-server-settings)
