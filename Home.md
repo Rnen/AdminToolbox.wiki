@@ -1,2 +1,3 @@
 Welcome to the AdminToolbox wiki!
-https://github.com/Rnen/AdminToolbox/wiki/_Sidebar
+
+Pages can be found to your right
