@@ -6,7 +6,7 @@
   * [Advanced Commands][advancedcommands]
 * ### [Server Configs][configs]
 
-[home]: https://github.com/Rnen/AdminToolbox/wiki4
+[home]: https://github.com/Rnen/AdminToolbox/wiki
 [install]: https://github.com/Rnen/AdminToolbox/wiki/How-To-Install
 [commands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation
 [regularcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#administration-commands--gameplay-commands
