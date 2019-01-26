@@ -1,6 +1,7 @@
 # Wiki Navigation
 * ### [Home][home]
 * ### [How to install][install]
+  * [AdminToolbox AutoUpdater][updatebat]
 * ### **Commands**
   * [Normal Commands][regularcommands]
   * [Advanced Commands][advancedcommands]
@@ -12,3 +13,4 @@
 [regularcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#administration-commands--gameplay-commands
 [advancedcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#advanced-commands-theese-are-harder-to-use-andor-requires-more-values
 [configs]: https://github.com/Rnen/AdminToolbox/wiki/Configuration-Documentation
+[updatebat]: https://github.com/Rnen/AdminToolbox/wiki/The-AdminToolbox-AutoUpdate.bat
