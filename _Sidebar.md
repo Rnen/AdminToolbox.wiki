@@ -7,6 +7,7 @@
   * [Normal Commands][regularcommands]
   * [Advanced Commands][advancedcommands]
 * ### [Server Configs][configs]
+  * [Server Name Variables][servernamevars]
 
 [home]: https://github.com/Rnen/AdminToolbox/wiki
 [install]: https://github.com/Rnen/AdminToolbox/wiki/How-To-Install
@@ -15,3 +16,4 @@
 [advancedcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#advanced-commands-theese-are-harder-to-use-andor-requires-more-values
 [configs]: https://github.com/Rnen/AdminToolbox/wiki/Configuration-Documentation
 [updatebat]: https://github.com/Rnen/AdminToolbox/wiki/The-AdminToolbox-AutoUpdate.bat
+[servernamevars]: https://github.com/Rnen/AdminToolbox/wiki/AdminToolbox-Server-Name-Variables
