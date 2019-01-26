@@ -21,7 +21,8 @@ admintoolbox_block_role_damage: 8:1,6:12:13:15
 ```
 ***
 ### Info Settings
-Intercom Config Option | Value Type | Default Value | Description
+Config Option | Value Type | Default Value | Description
+--- | :---: | :---: | ---
 admintoolbox_info_player_join | Boolean | True | Writes Playername in server console when player joins (Currently only works for players joining, not leaving)
 ***
 ### Intercom Settings
