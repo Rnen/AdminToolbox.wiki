@@ -1,0 +1,12 @@
+# Admin Toolbox Wiki
+* [Home][home]
+* Commands
+  * [Normal Commands][regularcommands]
+  * [Advanced Commands][advancedcommands]
+* [Server Configs][configs]
+
+[home]: https://github.com/Rnen/AdminToolbox/wiki/Wiki-Home
+[commands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation
+[regularcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#administration-commands--gameplay-commands
+[advancedcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#advanced-commands-theese-are-harder-to-use-andor-requires-more-values
+[configs]: https://github.com/Rnen/AdminToolbox/wiki/Configuration-Documentation
