@@ -1,6 +1,7 @@
 # Wiki Navigation
 * ### [Home][home]
-* ### [How to install][install]
+* ### **How to install**
+  * [Manual Install][install]
   * [AutoUpdater][updatebat]
 * ### **Commands**
   * [Normal Commands][regularcommands]
