@@ -1,4 +1,5 @@
 ### Note that all commands below requires you to have `enable_ra_server_commands:` set to true in your `config_gameplay.txt`, and your steamID64/SERVER-ROLE added to the whitelist for them to work. This is part of [Smod](https://github.com/Grover-c13/Smod2), not the plugin.
+***
 ## Administration COMMANDS / Gameplay COMMANDS
 Command | Value Type | Value Type | Description
 --- | :---: | :---: | ---
@@ -26,7 +27,7 @@ S / SERVERINFO |  | | Lists information on the server, such as the name, IP, por
 >Using `(command) list` will list all players with the currently enabled status. (Like godmode for example)
 
 >Find a complete list of Role ID's & Item ID's [HERE](https://github.com/Rnen/AdminToolbox/blob/master/.github/RESOURCES.md)
-
+***
 ### Advanced Commands (Theese are harder to use and/or requires more Values)
 Command | Value Type | Value Type |  Value_Type | Description
 --- | :---: | :---: | :---: | ---
@@ -40,4 +41,5 @@ POS | Player | GET | |  Gets XYZ position of `Player`
 EMPTY | Player | ItemTypeNumber / (D, DEL,DELETE) | (D, DEL,DELETE) | Drops all items (all unless specified) from the player's inv. If used with (D, DEL or DELETE), it deletes the items instead of dropping.
 
 > Player input doesn't need the full name, it will grab the closest matching name containing your entry
+***
 ## ^These commands work in both server console and text-based remote admin!^
