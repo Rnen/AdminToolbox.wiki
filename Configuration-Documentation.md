@@ -17,7 +17,8 @@ admintoolbox_block_role_damage | roleX:role1 |  |  Blocks damage between specifi
 ***
 ```yaml
 #Examle. Chaos cannot damage Dboys, scientists cannot harm any MTF. (But opposite is fine for both)
-admintoolbox_block_role_damage: 8:1,6:12:13:15```
+admintoolbox_block_role_damage: 8:1,6:12:13:15
+```
 ***
 ### Info Settings
 Intercom Config Option | Value Type | Default Value | Description
