@@ -6,5 +6,5 @@ ServerMod is a server side plugin system with a bunch of additional configuratio
 ## To install:
 
 1. Grab newest `.dll` file of AdminToolbox: [Latest Release](https://github.com/Rnen/AdminToolbox/releases/latest)
-2. Navigate to your **SCP Secret Lab** folder.
+2. Navigate to your **SCP Secret Lab Server** folder.
 3. Drag `AdminToolbox.dll` into the `YourServerFolder\sm_plugins` folder
