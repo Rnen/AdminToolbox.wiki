@@ -7,7 +7,7 @@
 * ### [Server Configs][configs]
 
 [home]: https://github.com/Rnen/AdminToolbox/wiki/Wiki-Home
-[install]: https://github.com/Rnen/AdminToolbox/wiki/Wiki-Home
+[install]: https://github.com/Rnen/AdminToolbox/wiki/How-To-Install
 [commands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation
 [regularcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#administration-commands--gameplay-commands
 [advancedcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#advanced-commands-theese-are-harder-to-use-andor-requires-more-values
