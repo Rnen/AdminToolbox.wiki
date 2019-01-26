@@ -1,7 +1,7 @@
 # Wiki Navigation
 * ### [Home][home]
 * ### [How to install][install]
-  * [AdminToolbox AutoUpdater][updatebat]
+  * [AutoUpdater][updatebat]
 * ### **Commands**
   * [Normal Commands][regularcommands]
   * [Advanced Commands][advancedcommands]
