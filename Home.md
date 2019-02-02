@@ -8,5 +8,3 @@
 > The [Main page](https://github.com/Rnen/AdminToolbox) will <u>always</u> be updated
 ***
 ### Different pages can be found in the navigation menu on the right.
-
-[[my internal link|/README.md]] 
