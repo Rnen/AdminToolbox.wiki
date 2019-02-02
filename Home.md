@@ -9,3 +9,4 @@
 ***
 ### Different pages can be found in the navigation menu on the right.
 
+[[my internal link|internal-ref]] 
