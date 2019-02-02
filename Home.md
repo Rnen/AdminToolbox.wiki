@@ -9,4 +9,4 @@
 ***
 ### Different pages can be found in the navigation menu on the right.
 
-[[my internal link|https://github.com/Rnen/AdminToolbox/wiki/Home]] 
+[[my internal link|/README.md]] 
