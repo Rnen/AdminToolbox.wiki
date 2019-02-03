@@ -9,6 +9,7 @@
     * [Ghost Mode][ghostmode]
 * ### [Server Configs][configs]
   * [Server Name Variables][servernamevars]
+* ### [Resources][resources]
 
 [home]: https://github.com/Rnen/AdminToolbox/wiki
 [install]: https://github.com/Rnen/AdminToolbox/wiki/How-To-Install
@@ -19,3 +20,4 @@
 [configs]: https://github.com/Rnen/AdminToolbox/wiki/Configuration-Documentation
 [updatebat]: https://github.com/Rnen/AdminToolbox/wiki/The-AdminToolbox-AutoUpdate.bat
 [servernamevars]: https://github.com/Rnen/AdminToolbox/wiki/AdminToolbox-Server-Name-Variables
+[resources]: ()
