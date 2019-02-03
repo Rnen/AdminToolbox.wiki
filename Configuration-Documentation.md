@@ -57,6 +57,7 @@ Name variables for intercom_transmit config:
 ***
 ### Logfile settings
 > File will be created at the path specified in `admintoolbox_folder_path` config
+
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
 admintoolbox_log_teamkills | Boolean | False | Writes teamkills to the AT logfile
