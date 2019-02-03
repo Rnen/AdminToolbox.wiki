@@ -1,3 +1,5 @@
-This is a page dedicated to a explanation of the servername variables
+## List of Server Name Variables
 
-> But it isnt written yet :c 
+Variable | Description
+:--:|:--
+$atversion | Displays the current AdminToolbox version
