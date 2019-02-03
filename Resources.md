@@ -1,14 +1,14 @@
 
 # Content:
-[Role ID's]()
+[Role ID's](https://github.com/Rnen/AdminToolbox/wiki/Resources#roleids-with-default-hps)
 
-[Item ID's]()
+[Item ID's](https://github.com/Rnen/AdminToolbox/wiki/Resources#item-ids)
 
-[DamageType ID's]()
+[DamageType ID's](https://github.com/Rnen/AdminToolbox/wiki/Resources#damagetype-ids)
 
-[Team ID's]()
+[Team ID's](https://github.com/Rnen/AdminToolbox/wiki/Resources#team-ids)
 
-[Room ID's]()
+[Room ID's](https://github.com/Rnen/AdminToolbox/wiki/Resources#room-ids)
 
 #
 ## RoleID's with default HP's
