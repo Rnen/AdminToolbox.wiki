@@ -90,7 +90,7 @@ admintoolbox_block_role_damage: 6:0-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17,1:
 
 admintoolbox_intercom_whitelist: owner:120:10, moderator:90:20
 ```
->Find a complete list of DamageID's, RoleID's and more [HERE](https://github.com/Rnen/AdminToolbox/blob/master/.github/RESOURCES.md)
+>Find a complete list of DamageID's, RoleID's and more in the [RESOURCES](https://github.com/Rnen/AdminToolbox/wiki/Resources) page!
 #
 
 ### Place any suggestions/problems in [issues](https://github.com/Rnen/AdminToolbox/issues)!
