@@ -23,7 +23,7 @@ ATCOLOR | Boolean | |  `Enable/Disable` admintoolbox colors in server console (c
 JAIL | Player | seconds |  Jails the player for the specified (if not specified, defaults to 1 year) time. Re-use to unjail.
 S / SERVERINFO |  | | Lists information on the server, such as the name, IP, port, player count, round number and duration, admintoolbox coloring, roundlock and jailed players
 KILL / SLAY | Player | | Kills target player. Using `*` will exclude the player using the command
-SPEAK | Player | | Sets player as Intercom Speaker. Use without Player to set yourself. If used while broadcast, the current broadcast will cancel.
+ATSPEAK / ATINTERCOM / AT-SPEAK | Player | | Sets player as Intercom Speaker. Use without Player to set yourself. If used while broadcast, the current broadcast will cancel.
 ATHELP | | | Opens this GitHub page for the user
 AT | HELP / INFO / DOWNLOAD |  | `INFO` compares the server's AT version with the latest GitHub one. `DOWNLOAD` opens a new browser page for the newest download
 SERVERSTATS / ROUNDSTATS | |  | Displays each type of victory since last server (re)boot
