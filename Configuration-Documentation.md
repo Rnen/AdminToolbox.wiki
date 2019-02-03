@@ -55,7 +55,8 @@ admintoolbox_intercomlock | Boolean | False | If true locks the intercom for non
 Name variables for intercom_transmit config:
 `$player` `$playerid` `$playerrole` `$playerteam` `$playerhp` (alternative `$playerhealth`) `$playerrank`
 ***
-### Logfile settings (file will be created at the path specified in `admintoolbox_folder_path` config)
+### Logfile settings
+> File will be created at the path specified in `admintoolbox_folder_path` config
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
 admintoolbox_log_teamkills | Boolean | False | Writes teamkills to the AT logfile
