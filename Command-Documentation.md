@@ -15,7 +15,7 @@ ROLE  | Player | ROLEID |  Sets player to ROLE without teleporting them to ROLE 
 KEEP / KEEPSETTINGS | Player| Boolean  | Enables keeping player settings on round restart.
 RLOCK / ROUNDLOCK | Boolean |    | Turns on/off round ending
 BD / BREAKDOORS | Player | Boolean |  Turns on/off breaking doors for that player.
-PL / PLOCK / PLAYERLOCK / PLAYERLOCKDOWN | Player | Boolean |  Locks all doors for the spesified player.
+PL / PLOCK / PLAYERLOCK / PLAYERLOCKDOWN | Player | Boolean |  Locks all doors for the specified player.
 SPEC / SPECTATOR | Player | Boolean |  Player will never spawn naturally.
 IK / INSTAKILL / INSTANTKILL | Player | Boolean |  Turns on/off instant kills for that player.
 ATDISABLE | | |  **Disables the Admintoolbox plugin.** Server will need restart to enable it again
@@ -40,7 +40,7 @@ WARP | ADD | Player | WarpName | Adds a warp point where `Player` is
 WARP | REMOVE | WarpName |   | Removes `WarpName` from WarpPoints
 WARP | LIST |   |   |  Lists current warp points
 WARP | Player | WarpName |   |  Teleports `Player` to `WarpName`
-POS | Player | ADD  |  x=5 y=10 | Teleports player 5 on X axis, 10 on Y axis (up).  (No need to use every cordinate (X Y Z))
+POS | Player | ADD  |  x=5 y=10 | Teleports player 5 on X axis, 10 on Y axis (up).  (No need to use every coordinate (X Y Z))
 POS | Player | SET  |  x=50 y=0 z=-50  | Sets player position to X:50 Y:0 Z:-50
 POS | Player | GET | |  Gets XYZ position of `Player`
 EMPTY | Player | ItemTypeNumber / (D, DEL,DELETE) | (D, DEL,DELETE) | Drops all items (all unless specified) from the player's inv. If used with (D, DEL or DELETE), it deletes the items instead of dropping. (The second del part is for if you use an item number)
