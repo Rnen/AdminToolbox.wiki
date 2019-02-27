@@ -8,6 +8,7 @@
   * [Advanced Commands][advancedcommands]
     * [Ghost Mode][ghostmode]
 * ### [Server Configs][configs]
+  * [Command Whitelist][]
   * [Server Name Variables][servernamevars]
 * ### [Resources][resources]
 
