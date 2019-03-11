@@ -56,7 +56,7 @@ Name variables for intercom_transmit config:
 `$player` `$playerid` `$playerrole` `$playerteam` `$playerhp` (alternative `$playerhealth`) `$playerrank`
 ***
 ### Logfile settings
-> File will be created at the path specified in `admintoolbox_folder_path` config
+> File(s) will be created at the path specified in `admintoolbox_folder_path` config (SL Appdata Folder by default)
 
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
@@ -66,9 +66,8 @@ admintoolbox_log_commands | Boolean | False | Writes command usage to the AT log
 admintoolbox_log_damage | Boolean | False | Writes all player-damage to the AT logfile
 admintoolbox_folder_path | String (Path) | %Appdata%\Roaming\SCP Secret Laboratory\ | Where the Admintoolbox folder will be located
 admintoolbox_stats_unified | Boolean | True | If true uses one folder for all servers, false creates a folder per server
-admintoolbox_logremover_hours_old | Int | 0 | Automaticly removes AT logs older than specified hours of age
+admintoolbox_logremover_hours_old | Int | 0 | Automaticly removes AT logs older than specified hours of age. 0 means disabled
 
->(file will be created in the `%AppData%\Roaming\SCP Secret Laboratory\ATServerLogs` folder
 ***
 ### Debug Settings
 Config Option | Value Type | Default Value | Description
