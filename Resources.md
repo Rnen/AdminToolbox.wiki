@@ -10,7 +10,7 @@
 
 [Room ID's](https://github.com/Rnen/AdminToolbox/wiki/Resources#room-ids)
 
-#
+***
 ## RoleID's with default HP's
 | RoleID | Role Name | Default HP |
 | :--- | :--- | ---: |
@@ -33,7 +33,7 @@
 |#16 | SCP-939-53 | HP: 2300 |
 |#17 | SCP-939-89 | HP: 2300 | 
 
-#
+***
 ## Item ID's
 | ItemID | Item Name |
 | :--- | :--- | 
@@ -68,7 +68,7 @@
 |#28| 7.62mm Ammo (MP4, Logicer ammo)
 |#29| 9mm ammo (Com15, P90 ammo)
 
-#
+***
 ## DamageType ID's
 | DamageTypeID | DamageType Name | Description|
 | :--- | :--- | ---: |
@@ -96,7 +96,7 @@
 #21| SCP_173 | Peanut
 #22| SCP_939 | Doggo
 
-#
+***
 ## Team ID's
 | TeamID | Team Name |
 | :--- | :--- | 
@@ -108,7 +108,7 @@
 #5| Spectator
 #6| Tutorial
 
-#
+***
 >Room ID's are not yet finished being documented
 ## Room ID's
 | Room ID | Description |
