@@ -2,7 +2,7 @@
 * ### [Home][home]
 * ### **How to install**
   * [Manual Install][install]
-  * [AutoUpdater][updatebat]
+  * [AutoUpdater.bat][updatebat]
 * ### **Commands**
   * [Normal Commands][regularcommands]
   * [Advanced Commands][advancedcommands]
