@@ -8,7 +8,7 @@
   * [Advanced Commands][advancedcommands]
     * [Ghost Mode][ghostmode]
 * ### [Server Configs][configs]
-  * [Command Whitelist][]
+  * [Command Whitelist][commandwhitelist]
   * [Server Name Variables][servernamevars]
 * ### [Resources][resources]
 
@@ -19,6 +19,7 @@
 [advancedcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#advanced-commands-theese-are-harder-to-use-andor-requires-more-values
   [ghostmode]: https://github.com/Rnen/AdminToolbox/wiki/Ghost-Mode
 [configs]: https://github.com/Rnen/AdminToolbox/wiki/Configuration-Documentation
+[commandwhitelist]: https://github.com/Rnen/AdminToolbox/wiki/Command-Whitelist-System
 [updatebat]: https://github.com/Rnen/AdminToolbox/wiki/The-AdminToolbox-AutoUpdate.bat
 [servernamevars]: https://github.com/Rnen/AdminToolbox/wiki/AdminToolbox-Server-Name-Variables
 [resources]: https://github.com/Rnen/AdminToolbox/wiki/Resources
