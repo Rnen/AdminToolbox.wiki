@@ -14,24 +14,24 @@
 ## RoleID's with default HP's
 | RoleID | Role Name | Default HP |
 | :--- | :--- | ---: |
-|#0| SCP-173 | HP: 3200 |
-|#1 | Class-D Personnel | HP: 100 |
-|#2 | Spectator | HP: 100 |
-|#3 | SCP-106 | HP:700 |
-|#4 | Nine-Tailed Fox Scientist | HP: 120 |
-|#5 | SCP-049 | HP: 1200 |
-|#6 | Scientist | HP: 100 |
-|#7 | SCP-079 | HP: 100 |
-|#8 | Chaos Insurgency | HP: 120 |
-|#9 | SCP-096 | HP: 2000 |
+|#0| SCP-173 | 3200 |
+|#1 | Class-D Personnel | 100 |
+|#2 | Spectator | 100 |
+|#3 | SCP-106 | 700 |
+|#4 | Nine-Tailed Fox Scientist | 120 |
+|#5 | SCP-049 | 1200 |
+|#6 | Scientist | 100 |
+|#7 | SCP-079 | 100 |
+|#8 | Chaos Insurgency | 120 |
+|#9 | SCP-096 | 2000 |
 |#10 | SCP-049-2 | HP: 400 |
-|#11 | Nine-Tailed Fox Lieutenant | HP: 120 |
-|#12 | Nine-Tailed Fox Commander | HP: 150 |
-|#13 | Nine-Tailed Fox Cadet | HP: 100 |
-|#14 | TUTORIAL | HP: 100 |
-|#15 | Facility Guard | HP: 100 |
-|#16 | SCP-939-53 | HP: 2300 |
-|#17 | SCP-939-89 | HP: 2300 | 
+|#11 | Nine-Tailed Fox Lieutenant | 120 |
+|#12 | Nine-Tailed Fox Commander | 150 |
+|#13 | Nine-Tailed Fox Cadet | 100 |
+|#14 | TUTORIAL | 100 |
+|#15 | Facility Guard | 100 |
+|#16 | SCP-939-53 | 2300 |
+|#17 | SCP-939-89 | 2300 | 
 
 ***
 ## Item ID's
