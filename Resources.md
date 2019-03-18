@@ -24,7 +24,7 @@
 |#7 | SCP-079 | 100 |
 |#8 | Chaos Insurgency | 120 |
 |#9 | SCP-096 | 2000 |
-|#10 | SCP-049-2 | HP: 400 |
+|#10 | SCP-049-2 | 400 |
 |#11 | Nine-Tailed Fox Lieutenant | 120 |
 |#12 | Nine-Tailed Fox Commander | 150 |
 |#13 | Nine-Tailed Fox Cadet | 100 |
