@@ -11,6 +11,7 @@
   * [Command Whitelist][commandwhitelist]
   * [Server Name Variables][servernamevars]
 * ### [Resources][resources]
+* ### [Plugin API][api]
 
 [home]: https://github.com/Rnen/AdminToolbox/wiki
 [install]: https://github.com/Rnen/AdminToolbox/wiki/How-To-Install
@@ -23,3 +24,4 @@
 [updatebat]: https://github.com/Rnen/AdminToolbox/wiki/The-AdminToolbox-AutoUpdate.bat
 [servernamevars]: https://github.com/Rnen/AdminToolbox/wiki/AdminToolbox-Server-Name-Variables
 [resources]: https://github.com/Rnen/AdminToolbox/wiki/Resources
+[api]: https://github.com/Rnen/AdminToolbox/wiki
