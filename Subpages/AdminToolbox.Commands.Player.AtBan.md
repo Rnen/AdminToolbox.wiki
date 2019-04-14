@@ -4,7 +4,7 @@ Bans IP/STEAMID for X minutes. (For banning offline users)
 
 ## Command usage
 
-* ATBAN ([string][csharp]: PlayerName/Label) ([string][csharp]: IP or SteamID) <[integer][csharp]: Minutes>
+* ATBAN ([string](csharp): PlayerName/Label) ([string](csharp): IP or SteamID) <[integer](csharp): Minutes>
 
 Parameter | Default State | Description
 --: | :--: | :--
