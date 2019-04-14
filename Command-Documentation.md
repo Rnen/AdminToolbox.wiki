@@ -5,7 +5,7 @@ Command | Value Type | Value Type | Description
 --- | :---: | :---: | ---
 P / PLAYER | Player |    | Lists all values for the specified Player
 PLAYERS |   |    | Lists all players + IP's + SteamID's.
-[ATBAN] | | | For banning offline user's IP/SteamID. See command's page for more info
+[ATBAN](https://github.com/Rnen/AdminToolbox/wiki/AdminToolbox.Commands.Player.AtBan) | | | For banning offline user's IP/SteamID. See command's page for more info
 ATGOD | Player | Boolean |  Turns on/off godmode for that player. Use without (bool) to toggle. Add `nodmg` after (bool) to turn on NoDmg as as well for this player
 NODMG | Player | Boolean | Turns on/off damageOutput for that player. Use without (bool) to toggle.
 ATHP / ATSETHP | Player | Integer  | Sets player HP to (Integer).
