@@ -5,6 +5,7 @@ Command | Value Type | Value Type | Description
 --- | :---: | :---: | ---
 P / PLAYER | Player |    | Lists all values for the specified Player
 PLAYERS |   |    | Lists all players + IP's + SteamID's.
+[ATBAN] | | | For banning offline user's IP/SteamID. See command's page for more info
 ATGOD | Player | Boolean |  Turns on/off godmode for that player. Use without (bool) to toggle. Add `nodmg` after (bool) to turn on NoDmg as as well for this player
 NODMG | Player | Boolean | Turns on/off damageOutput for that player. Use without (bool) to toggle.
 ATHP / ATSETHP | Player | Integer  | Sets player HP to (Integer).
@@ -44,7 +45,7 @@ POS | Player | ADD  |  x=5 y=10 | Teleports player 5 on X axis, 10 on Y axis (up
 POS | Player | SET  |  x=50 y=0 z=-50  | Sets player position to X:50 Y:0 Z:-50
 POS | Player | GET | |  Gets XYZ position of `Player`
 EMPTY | Player | ItemTypeNumber / (D, DEL,DELETE) | (D, DEL,DELETE) | Drops all items (all unless specified) from the player's inv. If used with (D, DEL or DELETE), it deletes the items instead of dropping. (The second del part is for if you use an item number)
-ATBAN / OBAN / OFFLINEBAN | PlayerName | IP/STEAMID | Minutes | Bans IP/STEAMID for X minutes. (For banning offline users)
+
 
 > Player input doesn't need the full name, it will grab the closest matching name containing your entry
 ***
