@@ -2,7 +2,7 @@
 
 * [Home][home]
 * [How to install][install]
-* [Command List][regularcommands]
+* [Command List][commands]
 * [Server Configs][configs]
   * [Command Whitelist][commandwhitelist]
   * [Server Name Variables][servernamevars]
