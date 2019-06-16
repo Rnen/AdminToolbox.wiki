@@ -5,7 +5,7 @@
 
 Parameter | Aliases | Description
 --: | :--: | :--
-* | ALL / EVERY | This will target all of the parameter type
+|* | ALL / EVERY | This will target all of the parameter type|
 
 
 
