@@ -72,41 +72,41 @@
 ## DamageType ID's
 | DamageTypeID | DamageType Name | Description|
 | :--- | :--- | ---: |
-#0| NONE | 
-#1| LURE | Stepping into the Femur Breaker
-#2| NUKE | Nuke explosion
-#3| WALL | Crush damage
-#4| DECONT | Decontamination
-#5| TESLA | Tesla gates
-#6| FALLDOWN | Fall damage
-#7| FLYING | Anti-Fly damage
-#8| CONTAIN | What kills SCP106 when the button is pressed
-#9| POCKET | Per-second damage in the pocket dim
-#10| RAGDOLLLESS | Damagetype used for not spawning a ragdoll
-#11| COM15 | Pistol
-#12| P90 | 
-#13| E11_STANDARD_RIFLE | NTF Rifle
-#14| MP7 | 
-#15| LOGICER | Chaos weapon
-#16| FRAG | Frag Grenades
-#17| SCP_049 | Plague doctor
-#18| SCP_049-2 | Zombie attacks
-#19| SCP_096 | Shy Guy
-#20| SCP_106 | Larry
-#21| SCP_173 | Peanut
-#22| SCP_939 | Doggo
+|#0| NONE | |
+|#1| LURE | Stepping into the Femur Breaker|
+|#2| NUKE | Nuke explosion|
+|#3| WALL | Crush damage|
+|#4| DECONT | Decontamination|
+|#5| TESLA | Tesla gates|
+|#6| FALLDOWN | Fall damage|
+|#7| FLYING | Anti-Fly damage|
+|#8| CONTAIN | What kills SCP106 when the button is pressed|
+|#9| POCKET | Per-second damage in the pocket dim|
+|#10| RAGDOLLLESS | Damagetype used for not spawning a ragdoll|
+|#11| COM15 | Pistol|
+|#12| P90 | |
+|#13| E11_STANDARD_RIFLE | NTF Rifle|
+|#14| MP7 | |
+|#15| LOGICER | Chaos weapon|
+|#16| FRAG | Frag Grenades|
+|#17| SCP_049 | Plague doctor|
+|#18| SCP_049-2 | Zombie attacks|
+|#19| SCP_096 | Shy Guy|
+|#20| SCP_106 | Larry|
+|#21| SCP_173 | Peanut|
+|#22| SCP_939 | Doggo|
 
 ***
 ## Team ID's
 | TeamID | Team Name |
 | :--- | :--- | 
-#0| SCP
-#1| Nine-Tailed Fox
-#2| Chaos Insurgency
-#3| Scientists
-#4| Class-D
-#5| Spectator
-#6| Tutorial
+|#0| SCP|
+|#1| Nine-Tailed Fox|
+|#2| Chaos Insurgency|
+|#3| Scientists|
+|#4| Class-D|
+|#5| Spectator|
+|#6| Tutorial|
 
 ***
 >Room ID's are not yet finished being documented

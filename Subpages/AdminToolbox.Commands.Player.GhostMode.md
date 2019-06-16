@@ -4,7 +4,7 @@ Command to go invisible for other players.
 
 ## Command usage
 
-* GHOSTMODE <[Player][player]> <[Boolean][csharp]: State> <[Boolean][csharp]: Visible to Spectator> <[Boolean][csharp]: Visible when speaking>```
+* GHOSTMODE <[Player][player]> <[Boolean][csharp]: State> <[Boolean][csharp]: Visible to Spectator> <[Boolean][csharp]: Visible when speaking>
 
 Parameter | Default State | Description
 --: | :--: | :--
@@ -36,6 +36,6 @@ GHOSTM | LIST / GET | | | | Would list all players with GHOSTMODE active
 All [bools][csharp] but the first "Enabled" is optional
 >The SMod `sm_enable_ghostmode` config needs to be set to `true` to use GHOSTMODE
 
-[csharp](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/built-in-types-table)
-[player](https://github.com/Rnen/AdminToolbox/wiki/AdminToolbox.Commands.Variables)
-[resources](https://github.com/Rnen/AdminToolbox/wiki/Resources)
+[csharp]: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/built-in-types-table
+[player]: https://github.com/Rnen/AdminToolbox/wiki/AdminToolbox.Commands.Variables
+[resources]: https://github.com/Rnen/AdminToolbox/wiki/Resources
