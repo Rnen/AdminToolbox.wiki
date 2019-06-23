@@ -67,6 +67,7 @@
 |#27| Disarmer
 |#28| 7.62mm Ammo (MP4, Logicer ammo)
 |#29| 9mm ammo (Com15, P90 ammo)
+|#30 | USP
 
 ***
 ## DamageType ID's
