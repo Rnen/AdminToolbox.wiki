@@ -28,6 +28,7 @@ ATSPEAK / ATINTERCOM / AT-SPEAK | Player | | Sets player as Intercom Speaker. Us
 ATHELP | | | Opens this GitHub page for the user
 AT | HELP / INFO / DOWNLOAD |  | `INFO` compares the server's AT version with the latest GitHub one. `DOWNLOAD` opens a new browser page for the newest download
 SERVERSTATS / ROUNDSTATS | |  | Displays each type of victory since last server (re)boot
+[GHOSTMODE](https://github.com/Rnen/AdminToolbox/wiki/AdminToolbox.Commands.Player.GhostMode) | | | For becoming invisible
 
 >Any `Player` variable can be switched out with `*` to target all players. Not specifying a bool toggles it.
 >Using `(command) list` will list all players with the currently enabled status. (Like godmode for example)
