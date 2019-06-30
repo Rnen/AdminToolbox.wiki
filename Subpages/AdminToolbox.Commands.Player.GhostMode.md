@@ -33,7 +33,7 @@ GHOSTM | LIST / GET | | | | Would list all players with GHOSTMODE active
 
 ### Note
 
-All [bools][csharp] but the first "Enabled" is optional
+All [bools][csharp] are optional
 >The SMod `sm_enable_ghostmode` config needs to be set to `true` to use GHOSTMODE
 
 [csharp]: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/built-in-types-table
