@@ -1,6 +1,6 @@
 # BREAKDOORS
 
-Does_a_thing
+Makes the user able to break doors upon interaction
 
 ## Command usage
 
@@ -8,6 +8,8 @@ Does_a_thing
 
 Parameter | Description
 --: | :--
+PLAYER | Self-Targeting | Unless other player is specified, targets self
+State | Toggle | Unless specified, enabled state toggles
 
 List of Aliases for the word `BREAKDOORS`
 
@@ -18,8 +20,9 @@ List of Aliases for the word `BREAKDOORS`
 
 Command | [Player][player] | [Bool][csharp] (Default: True)  | Description
 --- | :---: | :---: | ---
-BD | Evan | true | Enables breaking doors for Evan
+BD | Evan | true | Enables breaking doors for specified player
 BD | Robert | | Toggles the enabled/disabled state
+BREAKDOORS | LIST | | Lists all players with BREAKDOORS enabled
 
 ### Note
 

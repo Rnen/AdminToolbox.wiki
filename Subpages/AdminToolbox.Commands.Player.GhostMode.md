@@ -8,6 +8,7 @@ Command to go invisible for other players.
 
 Parameter | Default State | Description
 --: | :--: | :--
+PLAYER | Self-Targeting | Unless other player is specified, targets self
 State | N/A | The ON/OFF state of the command
 Visible to spectator | True | If spectator can see the user or not
 Visible while speaking | True | If other players can see the user while user is speaking
