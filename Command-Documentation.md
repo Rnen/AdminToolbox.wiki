@@ -33,7 +33,7 @@ SERVERSTATS / ROUNDSTATS | |  | Displays each type of victory since last server 
 >Any `Player` variable can be switched out with `*` to target all players. Not specifying a bool toggles it.
 >Using `(command) list` will list all players with the currently enabled status. (Like godmode for example)
 
->Find a complete list of Role ID's & Item ID's [HERE](https://github.com/Rnen/AdminToolbox/blob/master/.github/RESOURCES.md)
+>Find a complete list of Role ID's & Item ID's [HERE](https://github.com/Rnen/AdminToolbox/wiki/Resources)
 ***
 ### Advanced Commands (Theese are harder to use and/or requires more Values)
 Command | Value Type | Value Type |  Value Type | Description
